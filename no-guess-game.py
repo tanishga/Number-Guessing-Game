@@ -8,16 +8,16 @@ def playgame():
   choice=input("Enter your choice 1/2/3")
   if choice=="1":
     number=random.randint(1,50)
-    max-attempts=10
+    max_attempts=10
   elif choice=="2":
     number=random.randint(1,100)
-    max-attempts=8
+    max_attempts=8
   else:
     number=random.randint(1,200)
-    max-attempts=6
+    max_attempts=6
   attempts=0
-  print(f"You have {max attempts} attempts. Good Luck!!")
-  while attempts<max-attempts:
+  print(f"You have {max_attempts} attempts. Good Luck!!")
+  while attempts<max_attempts:
     guess=int(input("Enter your guess"))
     attempts+=1
     if guess<number:
@@ -25,8 +25,9 @@ def playgame():
     elif guess>number:
       print("Too High")
     else:
-      print(f"Correct! You guessed it in {max-attempts} attempts")
+      print(f"Correct! You guessed it in {attempts} attempts")
       return
-    print(f" Game Over! The correct number was {number}")
+  print(f"Game Over! The correct number was {number}")
+playgame()
     
 
